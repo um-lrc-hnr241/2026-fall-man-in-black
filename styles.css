@@ -2,8 +2,8 @@
   --text: #f5f0e6;
   --muted: #d1c9bb;
   --background: #151413;
-  --accent: #e0d2b8;
-  --border: #756d62;
+  --accent: #f0dfbf;
+  --border: #8b7c6c;
   --max-width: 68rem;
 }
 
@@ -40,6 +40,7 @@ main,
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
+  border-top: 2px solid #bd542e;
   border-bottom: 1px solid var(--border);
   background: rgba(15, 14, 13, 0.94);
 }
@@ -70,6 +71,10 @@ nav ul {
   list-style: none;
 }
 
+.journal-menu {
+  position: relative;
+}
+
 a {
   color: var(--accent);
 }
@@ -84,6 +89,7 @@ nav a,
 .journal-menu summary {
   color: var(--accent);
   cursor: pointer;
+  letter-spacing: 0.035em;
 }
 
 .journal-menu summary:hover,
@@ -124,13 +130,17 @@ a:focus-visible,
 }
 
 .project-quote {
-  margin: 1.5rem 0 0;
-  padding: 1rem 1.25rem;
+  max-width: 64rem;
+  margin: 1.5rem auto 0;
+  padding: 1.25rem;
+  border-top: 1px solid #bd542e;
+  border-bottom: 1px solid #bd542e;
   border-left: 0.25rem solid #bd542e;
-  background: rgba(17, 16, 15, 0.94);
+  background: rgba(17, 16, 15, 0.96);
   color: var(--text);
   font-size: clamp(1rem, 2.2vw, 1.25rem);
   font-style: italic;
+  text-align: center;
 }
 
 .project-quote p {
@@ -157,7 +167,7 @@ h1 {
   padding: clamp(1.5rem, 5vw, 3.5rem);
   position: relative;
   overflow: hidden;
-  border-left: 0.35rem solid var(--accent);
+  border-left: 0.35rem solid #bd542e;
   background: rgba(17, 16, 15, 0.91);
 }
 
